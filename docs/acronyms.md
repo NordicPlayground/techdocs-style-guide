@@ -19,7 +19,12 @@ Write every product name, feature name, and technical term in full on its first 
 
 This rule applies per page. If a reader lands on any page, they must find the full term defined before the acronym is used.
 
-**Exceptions:** Some acronyms are so universally recognized that they do not require spelling out: *USB, FAQ, URL, LED, RAM, CPU, API*. However, always consider your audience and context.
+**Exceptions:** Nordic documentation is for embedded developers. If an acronym is a standard term for embedded developers, you do not need to spell it out. For example:
+
+* Acronyms that almost every reader knows: *USB, FAQ, URL, LED, RAM, CPU,* and *API*.
+* Acronyms that are standard in embedded development: *GPIO, UART, SPI, TWI, PWM, ADC, DMA,* and *RTC*.
+
+If you are not sure that embedded developers know an acronym, spell it out on first use.
 
 ## Do not create unofficial acronyms
 
@@ -204,10 +209,9 @@ Avoid creating unnecessary acronyms or using non-standard abbreviations that red
   - "Software Development Kit (SDK)" → then "SDK"
   - "Real-Time Operating System (RTOS)" → then "RTOS"
 
-* **Technical terms**: Follow industry standards, but still spell out on first use per page
-  - "General Purpose Input/Output (GPIO)" → then "GPIO"
-  - "Universal Asynchronous Receiver/Transmitter (UART)" → then "UART"
-  - "Serial Peripheral Interface (SPI)" → then "SPI"
+* **Technical terms**: Follow industry standards. Spell out on first use per page, unless the term is standard for embedded developers (see [First use rule](#first-use-rule))
+  - "Key Management Unit (KMU)" → then "KMU"
+  - "RTC" on every use, with no spelled-out form
 
 ## Commonly confused terms
 

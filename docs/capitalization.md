@@ -118,7 +118,7 @@ For text annotations within diagrams, figures, and illustrations:
 * When using an acronym in possessive form, add `'s` directly.
   * Example: The nRF5340's performance.
 * Capitalize acronyms like "GHz" and "MHz" in numerical contexts, and do the same for units of measurement when used with numbers.
-  * Example: "256 kB of RAM."
+  * Example: "256 KiB of RAM."
 * Avoid using command names or technical terms in capitalized form unless required. For example, keep `nrfutil` as is without capitalization.
 * Use lowercase for file names, directory paths, or command options unless explicitly required.
   * Example: `~/Documents/myfile.txt` should keep its original case.

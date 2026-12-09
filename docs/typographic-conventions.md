@@ -624,7 +624,7 @@ For example:  If one or more of the CAPTURE tasks and the CLEAR task are trigger
 
 Also applies to unit values that are not immediately followed by the unit type, for example in memory requirement tables. If the unit value is supposed to be set in the code, treat it as a parameter and apply the conventions for "values" below.
 
-For example: 5 kB
+For example: 5 KiB
 
 === "Dita"
 

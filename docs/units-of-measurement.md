@@ -6,8 +6,9 @@ We adhere to the International System of Units (SI) for consistency and accuracy
 * For conversion of non-SI units to SI units, refer to the Conversion Table.
 * Refer to the formatting guidelines below for specific instructions on unit usage.
 * The uppercase 'K' and lowercase 'k' are distinguished as follows:
-  * 'K' represents 1024.
-  * 'k' represents 1000.
+  * 'k' represents 1000, as in kB (1000 bytes).
+  * 'K' represents 1024, as in KB (1024 bytes).
+  * For all byte and bit units, see [Units for bytes and bits](#units-for-bytes-and-bits).
 
 ## Formatting guidelines
 
@@ -18,7 +19,8 @@ We adhere to the International System of Units (SI) for consistency and accuracy
 * **Exceptions**:
   * Temperature: When using abbreviations for degrees Celsius or Fahrenheit, do not add a space before or after the degree symbol. Example: 15°C.
   * Percent sign: Example: 50%
-* Always spell out 'bit' and 'byte'; do not abbreviate as 'b' or 'B'.
+* Spell out 'bit' and 'byte' when they have no prefix. Do not abbreviate them as 'b' or 'B'. Example: 16 bits, 4 bytes.
+  * With a prefix, use the unit symbol. Example: 4 KiB, 256 kB, 2 Mbps.
 * When the value and unit are used as a modifier before a noun, use a hyphen between the number and the unit. This applies to both unit symbols and spelled-out units.
   * Example: a 16-bit address, a 10-kΩ resistor, a 3.5-mm headphone jack.
   * **Exception:** Do not add a hyphen before the percent sign or a temperature symbol. Example: a 50% increase, a 15°C rise.
@@ -97,20 +99,30 @@ Use American formatting for numbers:
 * Four-digit numbers do not require a comma: 1024 bytes or 1,024 bytes (both acceptable)
 * Use a period as the decimal separator: 3.3 V
 
-## Prefixes for binary powers
+## Units for bytes and bits
 
-| Factor | Abbreviation | Unit      | Value        | Note                        |
-| ------ | ------------ | --------- | ------------ | --------------------------- |
-| 2^10   | Kb (Kib)     | kilobit   | 1024 b       | Prohibited                  |
-| 2^10   | KB (KiB)     | kilobyte  | 1024 B       | Prohibited                  |
-| 2^20   | MB (MiB)     | megabyte  | 1048576 B    | Prohibited                  |
-| 2^30   | GB (GiB)     | gigabyte  | 1073741824 B | Prohibited                  |
+A kilobyte can mean 1000 bytes or 1024 bytes. You can use all the following units. Use the symbol that matches the value.
 
-Base 2 is assumed for these prefixes. Although these prefixes are not part of SI, they are commonly used in information technology to avoid incorrect usage of SI prefixes.
+| Symbol | Name     | Value           | Base |
+| ------ | -------- | --------------- | ---- |
+| kB     | kilobyte | 1000 B          | 10   |
+| KB     | kilobyte | 1024 B          | 2    |
+| KiB    | kibibyte | 1024 B          | 2    |
+| MB     | megabyte | 1,000,000 B     | 10   |
+| MiB    | mebibyte | 1,048,576 B     | 2    |
+| GB     | gigabyte | 1,000,000,000 B | 10   |
+| GiB    | gibibyte | 1,073,741,824 B | 2    |
+
+* Use a base-10 unit for decimal values, such as data rates and the sizes of network transfers. Example: The link transfers 256 kB per second.
+* Use a base-2 unit for binary values, such as the sizes of memory, flash, and partitions. Example: The partition is 4 KiB.
+* KiB, MiB, and GiB are the binary prefixes of the International Electrotechnical Commission (IEC) standard IEC 80000-13. They can only mean powers of 2, so they are the clearest choice for memory sizes.
+* KB means 1024 bytes only because of the uppercase 'K', and readers can confuse it with kB. If you use KB, use it for all binary values in the document. Do not mix KB and KiB in the same document.
+* MB and GB always mean powers of 10. For powers of 2, use MiB and GiB.
+* The same rules apply to bits: kb is 1000 bits, and Kb and Kib are 1024 bits.
 
 ## SI prefixes
 
-SI prefixes represent powers of 10. **They should not be used to indicate powers of 2**. For binary powers, the IEC has adopted separate prefixes, as defined in IEC 60027-2: 2005, third edition - *Letter symbols to be used in electrical technology – Part 2: Telecommunications and electronics.*
+SI prefixes represent powers of 10. **They should not be used to indicate powers of 2**. For binary powers, the IEC has adopted separate prefixes, as defined in IEC 80000-13 (which replaced IEC 60027-2). For byte and bit units, see [Units for bytes and bits](#units-for-bytes-and-bits).
 
 ### Positive powers of 10
 

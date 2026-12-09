@@ -457,8 +457,11 @@ Terms in the list that appear in <span style="color:red">red</span> are prohibit
 
 | Correct Use of Term   | Definition |
 | --------------------- | ---------- |
+| KB (abbr.)            | kilobyte, 1024 bytes. **Usage:** Allowed for binary values, but do not mix KB and KiB in the same document. Do not confuse KB with kB (1000 bytes). See [Units for bytes and bits](units-of-measurement.md#units-for-bytes-and-bits). |
+| kB (abbr.)            | kilobyte, 1000 bytes. **Usage:** Use for decimal values, such as data rates. See [Units for bytes and bits](units-of-measurement.md#units-for-bytes-and-bits). |
 | keystream (n., mod.)  | **Spelling:** One word. |
 | keyword (n., mod.)    | **Spelling:** One word. |
+| KiB (abbr.)           | kibibyte, 1024 bytes. **Usage:** Use for binary values, such as memory and partition sizes. See [Units for bytes and bits](units-of-measurement.md#units-for-bytes-and-bits). |
 
 [Back to top](#glossary)
 

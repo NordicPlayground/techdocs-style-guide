@@ -471,7 +471,7 @@ Terms in the list that appear in <span style="color:red">red</span> are prohibit
 | --------------------- | ---------- |
 | an LDO (abbr.)        | **Usage:** linear voltage regulator (LDO), not low-dropout regulator |
 | an LED (abbr.)        | **Usage:** Nordic pronunciation is an initialism, EL-EE-DEE, hence 'an'. (**Prohibited:** <span style="color:red">*a*</span> LED).</br>**Usage:** A blinking LED (**Prohibited:** <span style="color:red">'flash'</span>) |
-| life cycle (n.)       | Source: [Merriam-Webster](https://www.merriam-webster.com/dictionary/life%20cycle) |
+| life cycle (n.)       | Source: [Merriam-Webster](https://www.merriam-webster.com/dictionary/life%20cycle)</br>**Exception:** Keep the one-word spelling 'Lifecycle' in the names that the Arm PSA Certified specifications define, for example *PRoT Security Lifecycle*, *Debug Lifecycle state*, and *Root of Trust Lifecycle state*. |
 | link-local (mod.)     | **Spelling:** lowercase, with a hyphen.</br>**Example:** a *link-local* address (source: [CDE](http://lookup.computerlanguage.com/host_app/search?cid=C999999&term=link-local%20address)) |
 | <span style="color:red">lithium ferro-phosphate (LiFePO<sub>4</sub>)</br>lithium ferrous-phosphate (LiFePO<sub>4</sub>)</span> | **Status:** Prohibited. Use 'lithium iron phosphate'. |
 | lithium-ion (Li-ion)              | Use full form in first occurrence. Use separately from lithium-polymer.</br>**Prohibited:** <span style="color:red">*LiPo*</span> batteries, <span style="color:red">*L+*</span> |

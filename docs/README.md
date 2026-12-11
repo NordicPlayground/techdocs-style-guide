@@ -7,7 +7,8 @@ The Nordic TechDocs Style Guide is the authoritative reference for technical wri
 This guide consolidates rules from multiple sources. When sources conflict, follow this precedence:
 
 1. **This style guide** (takes precedence)
-2. [Merriam-Webster dictionary](https://www.merriam-webster.com/) (spelling and usage)
+2. **Technical terminology** of the standards, specifications, and industry documentation for the subject. When a technical term is spelled differently from the dictionary, use the technical spelling, for example *lifecycle*.
+3. [Merriam-Webster dictionary](https://www.merriam-webster.com/) (spelling and usage)
 
 The guide was originally forked from the [Microsoft Style Guide](https://github.com/MicrosoftDocs/microsoft-style-guide/tree/main/styleguide) and has since been substantially expanded with Nordic-specific guidelines and industry best practices.
 

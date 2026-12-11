@@ -10,7 +10,7 @@ Use a semicolon in the following situations.
 
 | Situation | Examples |
 |-----------|----------|
-| **Between two independent clauses that are not joined by a conjunction.** | Select **Options**; then select **Automatic backups** |
+| **Between two independent clauses that are not joined by a conjunction.** | The first slot holds the active image; the second slot holds the update |
 | **Between contrasting statements that are not joined by a conjunction.** | What is considered powerful changes over time; today's advanced feature might be commonplace tomorrow |
 | **With conjunctive adverbs connecting independent clauses**</br> Though acceptable, prefer splitting into separate sentences for clarity. | The device supports low-power mode; however, full functionality requires active mode. | The device supports low-power mode. However, full functionality requires active mode. |
 

@@ -11,7 +11,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 - Replaced the unclear "Prefixes for binary powers" table in `units-of-measurement.md`, which marked KB, KiB, MB, and GB as "Prohibited", with the "Units for bytes and bits" section. kB (1000 bytes), KB (1024 bytes), and KiB (1024 bytes) are all allowed when they match the value. KiB, MiB, and GiB are recommended for memory sizes. Added glossary entries for kB, KB, and KiB, and updated the memory examples in `capitalization.md` and `typographic-conventions.md` to KiB.
 - Clarified that 'bit' and 'byte' are spelled out only without a prefix.
 - Updated the reference for binary prefixes from IEC 60027-2 to IEC 80000-13.
-- Added an exception to the glossary entry for life cycle: keep the one-word spelling 'Lifecycle' in the names that the Arm PSA Certified specifications define, such as PRoT Security Lifecycle, Debug Lifecycle state, and Root of Trust Lifecycle state.
+- Changed the preferred spelling from 'life cycle' to 'lifecycle', the form that the Arm PSA Certified specifications and Nordic documentation use. Added the rule that technical terminology of the field takes precedence over the dictionary spelling to the sources hierarchy in `README.md` and to the glossary.
 
 ## [Release 1.0.2] - 2026-10-20
 

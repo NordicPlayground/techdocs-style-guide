@@ -12,6 +12,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 - Clarified that 'bit' and 'byte' are spelled out only without a prefix.
 - Updated the reference for binary prefixes from IEC 60027-2 to IEC 80000-13.
 - Updated the glossary entry: 'lifecycle' is preferred and 'life cycle' is still allowed, but do not use both in the same document or documentation set. Use the upstream spelling, or the writer's choice if there is none. 'life-cycle' is prohibited. Added the rule that technical terminology of the field takes precedence over the dictionary spelling to the sources hierarchy in `README.md` and to the glossary.
+- Allowed a comma before 'then' in a sequence of actions in `commas.md`, for example *Select **Options**, then select **Enable fast saves**.* The rule against joining independent clauses with a comma now asks for two sentences instead of a semicolon, as `semicolons.md` advises. Updated the matching example in `semicolons.md`.
 
 ## [Release 1.0.2] - 2026-10-20
 

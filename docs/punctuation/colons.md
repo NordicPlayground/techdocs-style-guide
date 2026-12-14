@@ -10,7 +10,7 @@ Use a colon in the following situations.
 |-----------|----------|
 | **To introduce a list** | We can create a backup of all sorts of things to make the transition easier, including:</br> • The apps you've installed on your phone.</br> • The passwords for your accounts.</br> • Your call history. |
 | **Within sentences**</br> Use sparingly. Try to use 2 sentences instead | Microsoft ActiveSync does not recognize this device for one of two reasons: the device wasn't connected properly or the device is not a smartphone |
-| **In titles and headings**</br> Capitalize the word after it | Get started with Azure IoT: An interactive developer guide |
+| **In titles and headings**</br> Capitalize the word after it only if it is a proper noun or starts a complete sentence | Get started with Azure IoT: an interactive developer guide</br>Appendix A: J-Link Commander reference scripts |
 | **Before explanatory text**</br> Indicates the clause will be further explained | This software package was doomed from the start: Customer requirements were never defined, and management was not committed to the project |
 | **After an introduction**</br> After an intro to a statement or question | Here is the choice: Do you want to save the file or delete it? |
 | **With the name of a disk drive** | Insert the CD into drive **A:** and press Return |

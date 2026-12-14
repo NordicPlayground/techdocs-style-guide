@@ -67,7 +67,7 @@ Define the acronym in the body text immediately following the heading.
 
 ### Limit heading depth
 
-Use a maximum of four heading levels. Deeper nesting indicates organizational problems:
+Use a maximum of four heading levels below the page or document title. The title is not a heading level: in Markdown, the title is `#` and the four levels are `##` to `#####`. Deeper nesting indicates organizational problems:
 
 * **Level 1**: Major chapter or topic divisions
 * **Level 2**: Primary subtopics

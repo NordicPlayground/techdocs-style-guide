@@ -6,6 +6,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## [Main Branch]
 
+### Added
+- Added *to sign in* and *sign-in* to the glossary as terms allowed only in documentation for Visual Studio Code and its extensions. Other documentation keeps *log in* and *login*.
+
 ### Updated
 - Updated the exceptions to the first use rule in `acronyms.md`: Nordic documentation is written for embedded developers, so acronyms that are standard for them do not need to be spelled out. The universally recognized acronyms (USB, FAQ, URL, LED, RAM, CPU, API) are now examples, and GPIO, UART, SPI, TWI, PWM, ADC, DMA, and RTC are added as examples of acronyms that are standard in embedded development. Updated the technical terms examples to match.
 - Replaced the unclear "Prefixes for binary powers" table in `units-of-measurement.md`, which marked KB, KiB, MB, and GB as "Prohibited", with the "Units for bytes and bits" section. kB (1000 bytes), KB (1024 bytes), and KiB (1024 bytes) are all allowed when they match the value. KiB, MiB, and GiB are recommended for memory sizes. Added glossary entries for kB, KB, and KiB, and updated the memory examples in `capitalization.md` and `typographic-conventions.md` to KiB.
